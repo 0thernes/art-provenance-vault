@@ -31,8 +31,7 @@ help:
 	@echo "  Targets run under Git Bash. See the comment block for PowerShell equivalents."
 
 setup:
-	pip install --quiet ruff jsonschema pre-commit
-	pre-commit install
+	pip install --quiet ruff jsonschema pytest
 
 lint:
 	ruff check src/

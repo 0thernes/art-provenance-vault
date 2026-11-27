@@ -1,0 +1,20 @@
+# Art Provenance Vault
+
+> Tamper-evident provenance manifests, Merkle anchoring, and git-backed ledger PoC for AI-assisted artwork. Built and verified to the Build Standard for LLMs v1.2.0.
+
+Start with AGENTS.md for commands and hard rules.
+
+## Agent instructions
+
+- [AGENTS.md](AGENTS.md): canonical agent instructions, hard rules, layout, and known traps
+- [repo.yaml](repo.yaml): Build Standard v1.2.0 manifest and item statuses
+
+## Project docs
+
+- [README.md](README.md): purpose, architecture overview, PoC scope, roadmap
+- [CLAIMS.md](CLAIMS.md): every claim mapped to its command, test, and falsification criterion
+- [LIMITATIONS.md](LIMITATIONS.md): PoC scope limits and literal-versus-metaphor table
+- [REPLICATION.md](REPLICATION.md): reproducible verification steps from a clean clone
+- [SECURITY.md](SECURITY.md): threat model and reporting policy
+- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md): layered provenance architecture
+- [docs/IP-STRATEGY.md](docs/IP-STRATEGY.md): five-pillar strategy and legal reality check

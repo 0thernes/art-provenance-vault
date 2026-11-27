@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "Art Provenance Vault"
+abstract: "Tamper-evident provenance manifests, RFC 6962-style Merkle anchoring, and git-backed ledger PoC for AI-assisted artwork."
+type: software
+authors:
+  - family-names: "Donahue"
+    given-names: "Alexander Stephen"
+    orcid: "https://orcid.org/0009-0006-8168-9648"
+    affiliation: "Independent Researcher, Spokane, WA, USA"
+    email: "0_0@0thernes.art"
+version: "0.1.3"
+date-released: "2026-06-12"
+license-url: "https://github.com/0thernes/art-provenance-vault/blob/main/LICENSE"
+repository-code: "https://github.com/0thernes/art-provenance-vault"

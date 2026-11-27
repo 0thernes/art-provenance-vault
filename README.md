@@ -4,7 +4,7 @@
 
 [![CI](https://github.com/0thernes/art-provenance-vault/actions/workflows/ci.yml/badge.svg)](https://github.com/0thernes/art-provenance-vault/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/0thernes/art-provenance-vault/actions/workflows/codeql.yml/badge.svg)](https://github.com/0thernes/art-provenance-vault/actions/workflows/codeql.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: Noncommercial](https://img.shields.io/badge/License-Noncommercial-blue.svg)](LICENSE)
 ![Status: PoC](https://img.shields.io/badge/status-PoC-orange)
 
 ## Vision
@@ -129,4 +129,4 @@ files for the highest-priority MVP work live in [docs/backlog/](docs/backlog/).
 
 ## License
 
-MIT — see [LICENSE](LICENSE). The MIT license covers this software; artwork manifests carry their own per-work SPDX license expressions.
+Noncommercial, Free-Forever — see [LICENSE](LICENSE). Maintained by Alexander Stephen Donahue (Independent Researcher, Spokane, WA, USA; ORCID [0009-0006-8168-9648](https://orcid.org/0009-0006-8168-9648); `0_0@0thernes.art`). Artwork manifests carry their own per-work SPDX license expressions.

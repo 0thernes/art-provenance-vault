@@ -1,0 +1,116 @@
+# Project manifest for the Build Standard for LLMs v1.2.0.
+standard: "1.2.0"
+name: "art-provenance-vault"
+description: "Tamper-evident provenance manifests, Merkle anchoring, and git-backed ledger PoC for AI-assisted artwork."
+owner: "0thernes"
+year: "2026"
+project_type: cli
+stack: [python]
+flags:
+  public: true
+  package: false
+  visual: false
+  ui: false
+  native: false
+  ai: false
+  personal_data: false
+  service: false
+  deployed: false
+  api: true
+  perf: false
+  concurrent: false
+  numeric: false
+  experimental: false
+  ml: false
+  formal: false
+items:
+  A01: {status: done, evidence: "README.md"}
+  A02: {status: done, evidence: "README.md"}
+  A03: {status: partial, evidence: "README.md", note: "MVP Scope CLI commands documented; add dedicated Quickstart heading later"}
+  A04: {status: partial, evidence: "README.md"}
+  A05: {status: n/a, note: "CLI proof of concept with no graphical UI"}
+  A06: {status: done, evidence: "LICENSE", note: "Owner-only dilemma: copyright line references legacy LLC name"}
+  A07: {status: done, evidence: "CHANGELOG.md"}
+  A08: {status: done, evidence: "VERSION"}
+  A09: {status: done, evidence: "tests/test_provenance.py"}
+  A10: {status: done, evidence: ".github/workflows/ci.yml"}
+  A11: {status: todo, note: "No release tag workflow yet"}
+  A12: {status: done, evidence: ".gitignore"}
+  A13: {status: done, evidence: ".gitattributes"}
+  A14: {status: done, evidence: "CONTRIBUTING.md"}
+  A15: {status: done, evidence: "CODE_OF_CONDUCT.md"}
+  A16: {status: done, evidence: "SECURITY.md"}
+  A17: {status: todo}
+  A18: {status: done, evidence: ".github/ISSUE_TEMPLATE/bug_report.yml"}
+  A19: {status: done, note: "GitHub About description set"}
+  A20: {status: done, evidence: "docs/ARCHITECTURE.md"}
+  A21: {status: todo, note: "Add ADRs under docs/adr/"}
+  A22: {status: done, evidence: "CITATION.cff"}
+  A23: {status: done}
+  A24: {status: done}
+  A25: {status: todo, note: "CI currently ubuntu-latest only"}
+  A26: {status: todo}
+  A27: {status: n/a, note: "CLI tool without a Pages demo"}
+  A28: {status: n/a, note: "Stdlib PoC without a PyPI package manifest"}
+  A29: {status: done, evidence: "docs/ROADMAP.md"}
+  A30: {status: todo}
+  A31: {status: done, evidence: "Makefile"}
+  A32: {status: done, evidence: "AGENTS.md"}
+  A33: {status: partial, evidence: "src/logging_config.py", note: "Env vars documented in module docstring and docs/OBSERVABILITY.md"}
+  A34: {status: n/a, note: "CLI tool, not a long-running service"}
+  A35: {status: todo}
+  A36: {status: n/a, note: "Not a deployed service"}
+  A37: {status: n/a, note: "No speed claims"}
+  A38: {status: n/a, note: "No GUI"}
+  A39: {status: n/a, note: "Zero runtime third-party dependencies"}
+  A40: {status: n/a, note: "Does not call or ship an AI model"}
+  A41: {status: n/a, note: "Not a published package"}
+  A42: {status: done, evidence: "README.md"}
+  A43: {status: n/a, note: "Not a library package"}
+  A44: {status: todo}
+  A45: {status: n/a, note: "Does not collect personal data"}
+  B01: {status: partial, evidence: "REPLICATION.md", note: "Makefile ci target exists; no justfile reproduce target yet"}
+  B02: {status: n/a, note: "Stdlib-only PoC without package manifest"}
+  B03: {status: done, evidence: "tests/test_merkle.py"}
+  B04: {status: done, evidence: "CLAIMS.md"}
+  B05: {status: done, evidence: "tests/test_provenance.py"}
+  B06: {status: done, evidence: "tests/test_provenance.py"}
+  B07: {status: partial, note: "Tamper localization regression coverage in tests/test_provenance.py"}
+  B08: {status: todo}
+  B09: {status: partial, evidence: "schemas/manifest.schema.json"}
+  B10: {status: todo}
+  B11: {status: todo}
+  B12: {status: todo}
+  B13: {status: todo}
+  B14: {status: todo}
+  B15: {status: n/a, note: "Pure Python stdlib, no native code"}
+  B16: {status: n/a, note: "Pure Python stdlib, no native code"}
+  B17: {status: done, evidence: "ruff.toml"}
+  B18: {status: todo}
+  B19: {status: n/a, note: "Single-threaded CLI"}
+  B20: {status: n/a, note: "No floating-point numerical computation"}
+  B21: {status: n/a, note: "Not a service"}
+  B22: {status: n/a, note: "PoC stage"}
+  B23: {status: n/a, note: "PoC stage"}
+  B24: {status: n/a, note: "PoC stage"}
+  B25: {status: n/a, note: "PoC stage"}
+  B26: {status: n/a, note: "No speed claims"}
+  B27: {status: n/a, note: "No speed claims"}
+  B28: {status: n/a, note: "No experimental or stochastic claims"}
+  B29: {status: n/a, note: "No experimental claims"}
+  B30: {status: n/a, note: "No experimental claims"}
+  B31: {status: n/a, note: "No experimental claims"}
+  B32: {status: n/a, note: "No experimental claims"}
+  B33: {status: n/a, note: "No ML model"}
+  B34: {status: n/a, note: "No generative AI calls"}
+  B35: {status: partial, evidence: ".github/workflows/codeql.yml"}
+  B36: {status: done, evidence: "docs/SECURITY-NOTES.md"}
+  B37: {status: todo}
+  B38: {status: todo}
+  B39: {status: n/a, note: "No published dataset"}
+  B40: {status: done, evidence: "docs/AUDIT.md"}
+  B41: {status: done, evidence: "LIMITATIONS.md"}
+  B42: {status: done, evidence: "CLAIMS.md"}
+  B43: {status: done, evidence: "REPLICATION.md"}
+  B44: {status: done, evidence: "REPLICATION.md"}
+  B45: {status: todo}
